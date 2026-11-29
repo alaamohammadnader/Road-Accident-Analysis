@@ -45,7 +45,7 @@ This project aims to analyze road traffic accidents in Addis Ababa, Ethiopia, to
 
 ## Project Files
 - *Excel:* Data cleaning, PivotTables, and initial analysis.
-- *Python:* Data analysis and visualization using Google Colab.
+- **Python:** [View Python Notebook](Road%20Accident%20Analysis.ipynb)
 - *SQL:* Data querying and analysis.
 - *Power BI:* Interactive dashboard and data visualization.
 - *Tableau:* Interactive data visualization.
