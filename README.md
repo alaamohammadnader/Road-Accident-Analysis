@@ -82,7 +82,7 @@ The analysis covers the following areas:
 | Team Member | Role | Responsibilities |
 |---|---|---|
 | Alaa Mohammad | Team Leader & Tableau Developer | Leading the project, coordinating team tasks, monitoring progress, and developing interactive dashboards using Tableau. |
-| Janna Ehan | SQL Developer | Database creation, data modeling, querying, and analysis using SQL. |
+| Janna Ehab | SQL Developer | Database creation, data modeling, querying, and analysis using SQL. |
 | Mariam Ahmed | SQL Developer | Database creation, data modeling, querying, and analysis using SQL. |
 | Aya Abd El Latief | Python Developer | Data preprocessing, data cleaning, exploratory data analysis, and statistical analysis using Python. |
 | Reham Gamal | Power BI Developer | Data modeling and developing interactive dashboards using Power BI. |
