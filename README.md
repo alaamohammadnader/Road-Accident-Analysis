@@ -28,6 +28,7 @@ The project analyzes accident records covering the years 2017–2020 to uncover 
 
 The dataset includes information about the driver (age, gender, education, driving experience), the vehicle (type, owner, service years, defects), the road (area, alignment, surface type and condition, junction type), environmental conditions (light, weather), and the accident itself (cause, collision type, number of vehicles and casualties, and severity).
 
+
 ## 🔍 Project Scope
 
 The analysis covers the following areas:
@@ -125,3 +126,6 @@ Road-Accident-Analysis/
 ## 👨‍🏫 Instructor
 
 Dr. Amal Mahmoud
+
+Final Project Drive:
+https://drive.google.com/drive/folders/1T2gu-48hrZ3iU379YTKHx7jyCh_2QnbE?usp=sharing
